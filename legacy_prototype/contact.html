@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us |Cygnus Rover Crew </title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" type="image/png" href="/images/logo.png" sizes="32x32">
+  <link rel="canonical" href="https://www.cygnusrovercrew.co.ke/contact"/>
+</head>
+<body>
+  <header>
+  <nav class="navbar">
+    <img src="images/logo.png" alt="Scouts Crew Logo" class="logo" />
+
+    <button class="menu-toggle" aria-label="Toggle Menu">
+      ☰
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="membership.html">Membership</a></li>
+        <li><a href="store.html">Store</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="donations.html">Donate</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="resources.html">Resources</a></li>
+    </ul>
+  </nav>
+</header>
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Contact Cygnus Rover Crew </h1>
+      <p>We'd love to hear from you! Reach out to join, collaborate, or learn more about our projects.</p>
+    </div>
+  </section>
+
+  <section class="mission">
+    <h2>Get in Touch</h2>
+
+    <form name="contact" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" action="/thank-you" class="contact-form">
+  
+  <!-- Hidden form-name for Netlify backend -->
+  <input type="hidden" name="form-name" value="contact" />
+
+  <!-- Honeypot field for spam protection -->
+  <p hidden>
+    <label>Don’t fill this out if you're human: <input name="bot-field" /></label>
+  </p>
+
+  <!-- Visible form fields -->
+  <label for="name">Name</label>
+  <input type="text" id="name" name="name" placeholder="Your Name" required />
+
+  <label for="email">Email</label>
+  <input type="email" id="email" name="email" placeholder="Your Email" required />
+
+  <label for="message">Message</label>
+  <textarea id="message" name="message" placeholder="Your Message" rows="6" required></textarea>
+
+  <button type="submit" class="btn">Send Message</button>
+</form>
+
+
+    <h3>Find Us</h3>
+    <p>Our scouts meet on the first sunday of every month at Uhuru gardens. Come and see what we are working on and how you can get involved.</p>
+
+    <div class="map-container">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.8183999999996!2d36.81307241575898!3d-1.2839995999999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f10d6640e3d4b%3A0x4e934e24a7d5b91!2sUhuru%20Gardens!5e0!3m2!1sen!2ske!4v1620000000000!5m2!1sen!2ske" width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+
+    <div class="social-links">
+      <a href="https://wa.link/ebsyne">WhatsApp</a>
+      <a href="https://www.instagram.com/cygnus_rover?igsh=cGp1eThidzc2YmNn">Instagram</a>
+      <a href="https://www.tiktok.com/@cygnusscoutsopencrew?_t=ZM-8y6m7xE7vQ0&_r=1">Tiktok</a>
+      <a href="https://youtube.com/@cygnusrovercrew?si=mlHm8YYoET2urlDn">Youtube</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 CYGNUS ROVER CREW. All rights reserved.</p>
+  </footer>
+   <script src="js/script.js"></script>
+</body>
+</html>

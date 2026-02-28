@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #1A4D2E;
+  --color-gold: #FFD700;
+  --color-background: #F9F7F1;
+  --color-foreground: #000000;
+  --font-lora: var(--font-lora);
+  --font-sans: var(--font-lora); /* Default to Lora as per design */
+}
+
+:root {
+  --background: #F9F7F1;
+  --foreground: #000000;
+}
+
+/* @media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+} */
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-lora), serif;
+  font-style: italic; /* Preserving original design choice */
+}
